@@ -26,7 +26,7 @@ Tip: these skills work best together. The triage skill feeds the follow-up list,
 ## Folder structure
 
 ```text
-grok-bot-mkb-skills/
+grok-bot-smb-skills/
 ├── LICENSE
 ├── README.md
 └── skills/
